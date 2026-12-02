@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff;
+    color: #222;
+    font-family: "Nunito", sans-serif;
+    line-height: 1.6;
+}
+
+/* ---------- CABEÇALHO (faixa escura) ---------- */
+#cabecalho {
+    background-color: #3f4e55;
+    padding: 20px 30px;
+}
+
+#cabecalho h1 {
+    color: #fff;
+    font-size: 22px;
+}
+
+/* ---------- MENU (faixa cinza clara) ---------- */
+#menu {
+    background-color: #f5f5f5;
+    padding: 0 30px;
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+#menu a {
+    color: #222;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 15px 12px;
+    border-bottom: 4px solid transparent;
+    transition: 0.3s;
+}
+
+#menu a:hover {
+    border-bottom: 4px solid #efb52a;
+    background-color: #fff;
+}
+
+/* ---------- SEÇÕES ---------- */
+section {
+    padding: 60px 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+section h2 {
+    color: #222;
+    font-size: 30px;
+    border-left: 6px solid #efb52a;
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+/* ---------- BANNER (faixa amarela) ---------- */
+#banner {
+    max-width: 100%;
+    background-color: #efb52a;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+#banner h2 {
+    border-left: none;
+    padding-left: 0;
+    font-size: 40px;
+}
+
+#banner p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #3f4e55;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    font-family: "Nunito", sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #222;
+    transform: scale(1.08);
+}
+
+/* ---------- SOBRE ---------- */
+#sobre > p {
+    max-width: 800px;
+    margin-bottom: 30px;
+}
+
+#valores {
+    display: flex;
+    gap: 20px;
+    
+}
+
+.valor {
+    flex: 1;
+    min-width: 220px;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 6px;
+    border-top: 4px solid #efb52a;
+}
+
+.valor h3 {
+    color: #3f4e55;
+    margin-bottom: 8px;
+}
+
+/* ---------- CURSOS ---------- */
+#cursos {
+    max-width: 100%;
+    background-color: #f5f5f5;
+}
+
+#lista-cursos {
+    display: flex;
+    gap: 25px;
+    
+    justify-content: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card {
+    flex: 1;
+    min-width: 260px;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 6px;
+    border-top: 4px solid #3f4e55;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-top: 4px solid #efb52a;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.icone {
+    font-size: 50px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover .icone {
+    transform: scale(1.3);
+}
+
+.card h3 {
+    color: #3f4e55;
+    margin: 10px 0;
+    text-align: center;
+}
+
+.card ul {
+    margin: 12px 0 12px 20px;
+}
+
+.atuacao {
+    font-size: 14px;
+    color: #3f4e55;
+}
+
+/* ---------- CONTATO ---------- */
+#contato {
+    max-width: 100%;
+    background-color: #f5f5f5;
+}
+
+#contato h2 {
+    max-width: 1100px;
+    margin: 0 auto 25px auto;
+}
+
+#contato-conteudo {
+    display: flex;
+    gap: 30px;
+
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+#info,
+#formulario {
+    flex: 1;
+    min-width: 280px;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 6px;
+}
+
+#info h3,
+#formulario h3 {
+    color: #3f4e55;
+    margin-bottom: 12px;
+}
+
+#mapa {
+    width: 100%;
+    height: 250px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+#formulario label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+#formulario input,
+#formulario select,
+#formulario textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    font-family: "Nunito", sans-serif;
+    transition: 0.3s;
+}
+
+#formulario input:focus,
+#formulario select:focus,
+#formulario textarea:focus {
+    border-color: #efb52a;
+    outline: none;
+}
+
+#formulario .botao {
+    margin-top: 20px;
+}
+
+/* ---------- RODAPÉ ---------- */
+#rodape {
+    background-color: #3f4e55;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    border-top: 6px solid #efb52a;
+}

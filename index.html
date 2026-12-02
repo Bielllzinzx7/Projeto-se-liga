@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CCM - Leonardo da Vinci</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO E MENU -->
+    <header id="cabecalho">
+        <h1>CCM - Leonardo da Vinci</h1>
+    </header>
+
+    <nav id="menu">
+        <a href="#banner">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#video">Vídeo</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <main>
+
+        <!-- BANNER -->
+        <section id="banner">
+            <h2>Bem-vindo ao Colégio Leonardo da Vinci</h2>
+            <p>Educação pública de qualidade em Dois Vizinhos/PR</p>
+            <a href="#cursos" class="botao">Conheça nossos cursos</a>
+        </section>
+
+        <!-- SOBRE -->
+        <section id="sobre">
+            <h2>Sobre o Colégio</h2>
+            <p>
+                O Colégio Estadual Cívico-Militar Leonardo da Vinci fica em Dois Vizinhos, no
+                sudoeste do Paraná. Atende estudantes do Ensino Fundamental, Ensino Médio e
+                Educação Profissional.
+            </p>
+            <div id="valores">
+                <article class="valor">
+                    <h3>Missão</h3>
+                    <p>Formar cidadãos conscientes, preparados para o estudo e para o mercado de trabalho.</p>
+                </article>
+                <article class="valor">
+                    <h3>Valores</h3>
+                    <p>Respeito, disciplina, responsabilidade e compromisso com a comunidade.</p>
+                </article>
+                <article class="valor">
+                    <h3>Visão</h3>
+                    <p>Ser referência em ensino público e profissionalizante na nossa região.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- CURSOS -->
+        <section id="cursos">
+            <h2>Nossos Cursos</h2>
+            <div id="lista-cursos">
+
+                <article class="card">
+                    <div class="icone">💻</div>
+                    <h3>Técnico em Desenvolvimento de Sistemas</h3>
+                    <p>Curso voltado para tecnologia e programação, onde o aluno aprende a criar sites, aplicativos e sistemas.</p>
+                    <ul>
+                        <li>Lógica de programação</li>
+                        <li>HTML, CSS e JavaScript</li>
+                        <li>Banco de dados</li>
+                    </ul>
+                    <p class="atuacao"><strong>Área de atuação:</strong> empresas de software, desenvolvimento web e suporte em TI.</p>
+                </article>
+
+                <article class="card">
+                    <div class="icone">🩺</div>
+                    <h3>Técnico em Enfermagem</h3>
+                    <p>Curso focado em saúde e cuidados com as pessoas, com aulas teóricas e práticas.</p>
+                    <ul>
+                        <li>Cuidados com o paciente</li>
+                        <li>Primeiros socorros</li>
+                        <li>Estágio supervisionado</li>
+                    </ul>
+                    <p class="atuacao"><strong>Área de atuação:</strong> hospitais, postos de saúde, clínicas e home care.</p>
+                </article>
+
+                <article class="card">
+                    <div class="icone">📚</div>
+                    <h3>Formação de Docentes</h3>
+                    <p>Curso voltado para educação e pedagogia, que prepara o aluno para ser professor.</p>
+                    <ul>
+                        <li>Didática e metodologias</li>
+                        <li>Educação infantil</li>
+                        <li>Estágio em sala de aula</li>
+                    </ul>
+                    <p class="atuacao"><strong>Área de atuação:</strong> educação infantil e anos iniciais do Ensino Fundamental.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato">
+            <h2>Contato e Localização</h2>
+            <div id="contato-conteudo">
+
+                <div id="info">
+                    <h3>Informações</h3>
+                    <p><strong>Endereço:</strong> Av. Salgado Filho, 175 - Centro, Dois Vizinhos/PR - CEP 85660-000</p>
+                    <p><strong>Telefone:</strong> (46) 3536-3913</p>
+                    <p><strong>Atendimento:</strong> Segunda a sexta, das 7h30 às 17h30</p>
+                    <iframe id="mapa"
+                        src="https://www.google.com/maps?q=Av.+Salgado+Filho,+175,+Dois+Vizinhos,+PR&output=embed"
+                        title="Mapa do colégio" loading="lazy"></iframe>
+                </div>
+
+                <form id="formulario">
+                    <h3>Fale com a gente</h3>
+
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" placeholder="Seu nome">
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="seu@email.com">
+
+                    <label for="curso">Curso de interesse</label>
+                    <select id="curso">
+                        <option>Desenvolvimento de Sistemas</option>
+                        <option>Enfermagem</option>
+                        <option>Formação de Docentes</option>
+                    </select>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" rows="5" placeholder="Escreva sua mensagem"></textarea>
+
+                    <button type="button" class="botao">Enviar</button>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer id="rodape">
+        <p>&copy; 2026 Colégio Estadual Leonardo da Vinci - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+
+</html>
